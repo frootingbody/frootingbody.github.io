@@ -122,12 +122,25 @@ def load_photos():
     return sorted(photos, key=lambda p: (p["place"], p["series"]))  # mixes the series on the main wall
 
 
+def split_date(name):
+    """Read a date at the start of a file name (2026-10-31, 2026-10 or 10-31-2026) and return it with the rest."""
+    match = re.match(r"(\d{4})-(\d\d?)(?:-(\d\d?))?(?=[-_ ]|$)[-_ ]*(.*)", name)
+    if match:
+        year, month, day, rest = match.groups()
+    else:
+        match = re.match(r"(\d\d?)-(\d\d?)-(\d{4})(?=[-_ ]|$)[-_ ]*(.*)", name)
+        if not match:
+            return (0, 0, 0), name
+        month, day, year, rest = match.groups()
+    return (int(year), int(month), int(day or 0)), rest
+
+
 def load_animations():
     files = [p for p in (CONTENT / "animations").iterdir() if p.suffix.lower() in PICTURES | MOVING]
     art = []
-    for path in sorted(files, key=lambda p: p.name, reverse=True):
+    for path in sorted(files, key=lambda p: (split_date(p.stem)[0], p.name), reverse=True):
         base = OUT / "art" / slugify(path.stem + path.suffix)
-        title = re.sub(r"[-_]+", " ", re.sub(r"^\d{4}-\d\d-\d\d[-_ ]*", "", path.stem)).strip()
+        title = re.sub(r"[-_]+", " ", split_date(path.stem)[1]).strip()
         try:
             if path.suffix.lower() in MOVING:
                 fit = "scale='min(1280,iw)':'min(1280,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2"
