@@ -1,0 +1,46 @@
+media:
+  - {name: photos, label: Photos, input: content/photos, output: content/photos}
+  - {name: animations, label: Illustrations and animations, input: content/animations, output: content/animations}
+  - {name: images, label: Pictures inside writing, input: content/images, output: content/images}
+settings:
+  content:
+    merge: true
+content:
+  - name: poetry
+    label: Poetry
+    type: collection
+    path: content/poetry
+    format: yaml-frontmatter
+    view: {primary: title, fields: [title, date]}
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: date, label: Date, type: date, required: true}
+      - {name: body, label: Poem, type: text, description: "Line breaks and indents stay exactly as you type them. Put *asterisks* around words for italics."}
+  - name: essays
+    label: Prose and essays
+    type: collection
+    path: content/essays
+    format: yaml-frontmatter
+    view: {primary: title, fields: [title, date]}
+    fields:
+      - {name: title, label: Title, type: string, required: true}
+      - {name: date, label: Date, type: date, required: true}
+      - {name: body, label: Text, type: rich-text, options: {media: images}}
+  - name: about
+    label: About page
+    type: file
+    path: content/about.md
+    format: yaml-frontmatter
+    fields:
+      - {name: title, label: Heading, type: string}
+      - {name: body, label: Text, type: rich-text, options: {media: images}}
+  - name: settings
+    label: Homepage and settings
+    type: file
+    path: content/settings.yml
+    format: yaml
+    fields:
+      - {name: name, label: Site name, type: string}
+      - {name: tagline, label: Line at the bottom of each page, type: string}
+      - {name: mouth, label: Words from the mouth, type: string, list: true, description: "Leave empty to use your newest titles."}
+      - {name: brain, label: Inside the brain, type: file, options: {media: animations}, description: "Pick one animation or drawing."}
