@@ -1,6 +1,20 @@
 ---
-title: "The Self Amidst Selves"
-date: 2020-02-06
-link: https://collectedbeing.wordpress.com/2020/02/06/the-self-amidst-selves/
-starter: true
+title: The Self Amidst Selves
+date: '2020-02-06'
 ---
+I have taken, compared, and become all too much engrossed in a number of personality tests. I used to be obsessed with them throughout middle and high school. Even silly topics had to have an answer: Which animal was I? What flower described me? Which Naruto character was I? What sort of cheese? How about form of potato? If I was a sex toy, which sex toy would I be? How about random office object?
+
+![](content/images/im-a-burrito-1.png)  
+*One of my stupid quizzes I have taken*
+
+I suppose I just wanted to find some deeper meaning or reveal some hidden truth about myself (if I’m a vibrator instead of a dildo, does this mean I shake things up?). Or maybe I just wanted to validate what I already felt about myself (staplers ***do*** hold people together). Was the self I paraded publicly the same as the self I felt when alone and within? Oftentimes, I wanted to address all of these and the apprehension of getting my results for each quiz had me on the edge of my seat. It was almost like a test of whether I knew myself.
+
+I recently fell back into this after a conversation about Meyers-Briggs Type Indicators (MBTI) and I became enthralled by how accurate mine is. I think it never fully hit me when I was younger (maybe I wasn’t developed enough yet), but now I can see quite clearly how I am an INFJ. Different from those other forays into finding myself though, I wanted to know what the MBTI was of other people in my life, especially those who I care about. It served as a window to knowing them at what felt like a different, potentially more holistic level.
+
+Now, the concept of a self and even of a personality is a bit shaky. There are endless academic articles, books, and essays attempting to address these questions from different angles or even throw out the terms altogether (MBTI itself is a bit controversial). A [paper](https://www.iiis.org/Ravven.pdf) that I think sits closest to what I believe is by Heidi Ravven who describes the self as a larger part of a collective whole that cannot exist outside of that whole as we are embedded within it. The concept of a self also (at least to me) serves a useful purpose. The foundation of social behavior seems to rely on distinguishing my self from the non-selves out there while still recognizing that they have agency and autonomy. Whether that is to help and support me or to hurt me, it seems beneficial to recognize the difference and apply internal states to others as a way of determining what is inside the elusive “black box” of another mind. Whether and how that black box informs personality are questions that remain. The podcast Invisibilia does a [pretty good job](https://www.npr.org/programs/invisibilia/482836315/the-personality-myth) of addressing the issues underlying that debate.
+
+Philosophical musings aside, I do think each relationship we have pulls out a different part of our self and feeds our brain in different ways. With many, I am the fun friend, the one who stays pepped up and energized and seeks to spread some awkward, but endearing positivity. With others, I am the inquisitive, reflective one who has a carefully approached question and hopefully even more carefully approached opinion. Perhaps even for some relationships I am the bitch, the asshole who accidentally did or said something that offended them because I wasn’t thinking or because it was a joke gone wrong. Each relationship I have brings out a different self and you need that diversity so you can be the true you, even if those selves are spread across different people.
+
+I think it’s beautiful I can do the same for others as well. That maybe the self I get to see is unique to our relationship. Others could know them for longer or maybe have been with them through trying times in their life, but the stage we occupied or continue to occupy together, because it only exists in that singular moment, can remain our own.
+
+I thrive on intimacy in relationships, especially romantic ones, so there are moments when I find it a little sad that there will be facets of others, like some shape with infinite sides and faces, which I will never experience. But, at the end of the day, that’s the beauty of being your own individual self within the larger whole. I suppose that means there are also infinite facets within the fractal of the self to discover, both individually and in others.
