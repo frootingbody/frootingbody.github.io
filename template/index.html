@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__NAME__</title>
+<meta name="description" content="Writing, photography and illustration.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Schibsted+Grotesk:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#171717;--soft:#62605e;--pink:#e294b7;--night:#141414;--serif:Newsreader,Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",Helvetica,Arial,sans-serif;transition:background .35s,color .35s;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+body[data-v=photography]{--bg:var(--night);--ink:#f3f1ee;--soft:#a9a6a2}
+body[data-v=illustration]{--bg:var(--pink);--ink:#171717;--soft:#3d2422}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:400;line-height:1.05;text-wrap:balance}h1{font:400 clamp(38px,6vw,64px)/1.05 var(--serif)}
+header,main,footer{width:100%;max-width:1320px;margin:auto;padding-inline:max(4vw,18px)}main{flex:1}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 32px;padding-block:18px;margin-block:0}
+header a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}header .name{font:400 22px var(--serif)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;font-size:16px}nav a{border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:currentColor}
+section[hidden]{display:none}footer{margin-block:0;padding-block:64px 28px;color:var(--soft);font-size:15px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+@media(max-width:560px){header{padding-block:10px}nav{gap:0 18px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head>
+<body data-v="home">
+<header><a class="name" href="#home">__NAME__</a>
+<nav aria-label="Main"><a href="#writing" data-part="mouth">Writing</a><a href="#photography" data-part="eyes">Photography</a><a href="#illustration" data-part="brain">Illustration</a><a href="#about">About</a></nav></header>
+<main>
+
+<section id="v-home">
+<style>
+.stage{text-align:center}.head{display:block;width:100%;height:min(80vh,780px);margin:auto;overflow:visible;touch-action:manipulation}
+@media(max-width:700px){.head{height:auto}}
+.head a{cursor:pointer;outline:none}.ln{fill:none;stroke:#171717;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.fill{fill:#fff}
+.hit{fill:transparent}.head a:focus-visible .hit{stroke:#171717;stroke-width:3;stroke-dasharray:4 8}
+ .brain{transform-box:fill-box;transform-origin:50% 100%;animation:bob 3.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-14px) scale(1.012,.99)}}
+.on .brain{animation:boop .8s ease-in-out 1,bob 3.4s ease-in-out .8s infinite}
+@keyframes boop{0%,100%{transform:none}20%{transform:scale(1.035,.94)}50%{transform:translateY(-38px) scale(.98,1.04)}80%{transform:scale(1.02,.97)}}
+.wv{animation:wv 4s linear infinite}.wv.b{animation:wv 2.8s linear infinite reverse}@keyframes wv{to{transform:translateX(-72px)}}
+.sun{animation:sun 7s ease-in-out infinite alternate}@keyframes sun{from{transform:translateY(62px)}to{transform:none}}
+.leap{transform-origin:0 0;transform:rotate(12deg);animation:leap 4.2s cubic-bezier(.4,.1,.6,.9) infinite}@keyframes leap{0%,20%{transform:rotate(82deg)}75%,100%{transform:rotate(-82deg)}}
+.bit{opacity:0;transform:translateY(300px) scale(.15);transform-box:fill-box;transform-origin:50% 100%;transition:transform .55s cubic-bezier(.3,1.7,.5,1),opacity .2s}
+.on .bit,.pop .bit{opacity:1;transform:none}
+.eye,.brow{transform-origin:0 0;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}.on .eye{transform:scale(1.6)}.on .brow{transform:translateY(-56px)}
+.closed,.shut .open{visibility:hidden}.shut .closed{visibility:visible}
+.photo{opacity:0}.pics .photo{opacity:1}
+.say{font:italic 400 124px var(--serif);fill:#000}.on .say{text-decoration:underline;text-decoration-thickness:6px}
+@media(prefers-reduced-motion:reduce){.bit{opacity:1;transform:none}}
+.hint{color:var(--soft);font-size:16px;min-height:1.6em;margin-top:4px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(56px,9vw,120px)}
+.trio a{display:flex;flex-direction:column;text-decoration:none;gap:12px}.trio .pic{aspect-ratio:4/5;overflow:hidden;display:grid;place-items:center}
+.trio img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.trio a:hover img{transform:scale(1.03)}
+.trio .poem{border:1.5px solid var(--ink);padding:24px;font:italic 400 clamp(32px,4.4vw,56px)/1.05 var(--serif)}.trio .draw{background:var(--pink)}.trio svg{width:78%}
+@media(max-width:640px){.trio{grid-template-columns:1fr}.trio .pic{aspect-ratio:5/4}}
+</style>
+<div class="stage"><h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">__NAME__</h1>
+<svg class="head" id="head" viewBox="190 60 2060 1900" role="group" aria-label="A drawing of a face with an open head. The mouth opens writing, the eyes open photography, the brain opens illustration.">
+<defs><clipPath id="bc"><path d="M1543 820L1540 809L1528 790L1515 778L1504 777L1482 754L1483 747L1498 722L1504 704L1503 676L1497 651L1489 629L1479 614L1466 589L1460 582L1452 576L1439 570L1407 559L1357 551L1321 558L1310 568L1303 581L1302 572L1304 557L1304 537L1301 528L1290 508L1277 490L1261 476L1249 471L1226 466L1195 465L1140 469L1116 474L1107 477L1070 497L1043 508L1034 514L1028 521L1026 512L1021 512L1015 508L1000 494L992 498L986 496L979 489L970 484L953 482L942 478L934 478L918 471L907 471L888 477L859 492L841 497L824 505L804 523L798 534L797 540L795 542L791 541L784 550L780 550L777 546L771 544L761 543L749 537L732 537L714 543L699 551L674 559L661 566L650 575L643 586L627 600L619 613L617 619L617 657L619 664L626 675L638 688L645 692L652 701L650 703L633 706L618 712L576 739L568 741L562 747L550 766L540 788L529 834L529 861L539 874L572 899L585 902L606 910L617 910L628 906L640 897L646 905L652 910L664 915L678 924L699 927L708 933L727 936L741 943L753 946L780 947L822 940L825 942L834 942L851 936L863 928L872 925L876 925L883 929L895 931L908 936L929 935L939 931L946 925L956 920L965 919L983 912L1024 888L1033 881L1038 882L1040 884L1043 893L1050 904L1050 911L1053 918L1061 926L1073 932L1101 933L1116 931L1139 925L1158 916L1163 912L1169 912L1186 918L1193 927L1206 932L1225 935L1242 935L1249 937L1290 938L1319 932L1343 924L1357 917L1366 907L1393 918L1402 924L1411 926L1421 926L1429 924L1434 921L1448 921L1466 917L1504 904L1524 890L1535 872L1541 855L1543 843Z"/></clipPath><clipPath id="eye-l"><path d="M-118 16L-114 27L-109 33L-86 46L-69 52L-49 57L-19 61L28 61L51 58L68 54L96 43L108 35L113 29L117 20L117 10L109 -6L96 -24L84 -36L68 -47L49 -56L31 -61L19 -63L-8 -63L-40 -55L-61 -45L-73 -37L-95 -17Z"/></clipPath><clipPath id="eye-r"><path d="M-106 7L-105 15L-99 25L-89 35L-77 43L-63 50L-45 56L-13 61L21 59L49 52L75 40L95 26L105 14L105 4L100 -14L91 -30L83 -39L70 -48L57 -54L43 -58L24 -61L-2 -61L-21 -58L-41 -52L-62 -42L-78 -31L-92 -17L-101 -4Z"/></clipPath></defs>
+<image href="face/head.webp" x="414" y="677" width="1194" height="1270"/>
+<a href="#illustration" data-part="brain" aria-label="Illustration and animation">
+ <g class="bit" style="transition-delay:0.00s"><image href="face/bit-yellow.webp" x="210" y="314" width="308" height="429"/></g><g class="bit" style="transition-delay:0.05s"><image href="face/bit-orange.webp" x="475" y="163" width="265" height="332"/></g><g class="bit" style="transition-delay:0.10s"><image href="face/bit-green.webp" x="781" y="103" width="273" height="295"/></g><g class="bit" style="transition-delay:0.15s"><image href="face/bit-blue.webp" x="1074" y="83" width="438" height="377"/></g><g class="bit" style="transition-delay:0.20s"><image href="face/bit-pink.webp" x="1443" y="199" width="252" height="330"/></g><g class="bit" style="transition-delay:0.25s"><image href="face/bit-red.webp" x="1570" y="333" width="347" height="419"/></g>
+ <g class="brain"><image href="face/brain.webp" x="528" y="464" width="1018" height="485"/>
+ <g clip-path="url(#bc)" id="inside"><!-- placeholder scene, used until an animation is chosen in the settings -->
+ <g transform="translate(-287 76) scale(3.31)"><circle class="ln sun" style="fill:#ffd84d" cx="462" cy="168" r="27"/>
+  <path class="ln wv a" style="fill:#7fb2ff" d="M200 214q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0V320H200Z"/>
+  <g transform="translate(372 268)"><g class="leap"><path class="ln" style="fill:#fff" d="M-26 -104C-12 -124 14 -122 26 -104L44 -118V-88L26 -102C14 -86 -12 -86 -26 -104Z"/><circle cx="-10" cy="-107" r="4" fill="#171717"/></g></g>
+  <path class="ln wv b" style="fill:#3f6fd8" d="M200 238q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0q18 -16 36 0t36 0V320H200Z"/></g></g>
+ <image href="face/folds.webp" x="526" y="460" width="1022" height="497"/></g>
+ <rect class="hit" x="500" y="440" width="1075" height="500" rx="200"/>
+</a>
+<a href="#photography" data-part="eyes" aria-label="Photography"><g class="lidwrap">
+<g transform="translate(792 1120)"><g class="brow"><image href="face/brow-l.webp" x="-132" y="-117" width="274" height="71"/></g><g class="eye left"><g class="open"><g clip-path="url(#eye-l)"><rect x="-124" y="-69" width="248" height="137" fill="#fafafa"/><g class="iris"><circle cx="-2" cy="-16" r="67"/><circle cx="-2" cy="-16" r="52" fill="#713725"/><circle cx="18" cy="-23" r="12" fill="#fff"/><image href="face/iris-l.webp" x="-69" y="-60" width="134" height="110"/></g><image class="photo" x="-130" y="-85" width="260" height="169" preserveAspectRatio="xMidYMid slice"/></g><image href="face/eye-l.webp" x="-124" y="-69" width="248" height="137"/></g><g class="closed"><image href="face/shut-l.webp" x="-123" y="9" width="247" height="61"/></g></g></g>
+<g transform="translate(1222 1127)"><g class="brow"><image href="face/brow-r.webp" x="-125" y="-124" width="247" height="61"/></g><g class="eye right"><g class="open"><g clip-path="url(#eye-r)"><rect x="-112" y="-67" width="224" height="134" fill="#fafafa"/><g class="iris"><circle cx="9" cy="-15" r="63"/><circle cx="9" cy="-15" r="48" fill="#713725"/><circle cx="28" cy="-22" r="12" fill="#fff"/><image href="face/iris-r.webp" x="-53" y="-61" width="124" height="108"/></g><image class="photo" x="-118" y="-83" width="236" height="166" preserveAspectRatio="xMidYMid slice"/></g><image href="face/eye-r.webp" x="-112" y="-67" width="224" height="134"/></g><g class="closed"><image href="face/shut-r.webp" x="-108" y="9" width="218" height="56"/></g></g></g></g>
+ <rect class="hit" x="620" y="965" width="775" height="275" rx="110"/>
+</a>
+<a href="#writing" data-part="mouth" aria-label="Writing">
+ <path id="gap" stroke="#000" stroke-width="12" stroke-linejoin="round" visibility="hidden"/><g id="lipb"><image href="face/lip-bottom.webp" x="869" y="1552" width="227" height="70"/></g><g id="lipt"><image href="face/lip-top.webp" x="853" y="1508" width="259" height="61"/></g>
+ <path id="breath" fill="none" d="M1000 1592C1180 1580 1350 1664 1560 1616S1950 1440 2240 1496"/>
+ <text class="say"><textPath href="#breath" id="say" startOffset="0" text-anchor="end"></textPath></text>
+ <path class="hit" d="M800 1455H1170L1500 1540 2240 1370V1590L1600 1740 1170 1700H800Z"/>
+</a></svg>
+<p class="hint" id="hint" aria-live="off">Try the eyes, the mouth or the brain</p></div>
+<div class="trio" id="trio"></div>
+</section>
+
+<section id="v-writing" hidden>
+<style>
+#v-writing h1,#v-photography h1,#v-illustration h1,#v-about h1{margin-block:clamp(28px,5vw,64px) 28px}
+.latest{display:block;text-decoration:none;border-block:1.5px solid var(--ink);padding-block:clamp(28px,5vw,64px);font:italic 400 clamp(44px,10vw,132px)/.98 var(--serif);letter-spacing:-.02em}.latest small{display:block;font:16px "Schibsted Grotesk",sans-serif;letter-spacing:0;color:var(--soft);margin-top:18px}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 7vw;margin-top:56px}.lists h2{font-size:17px;color:var(--soft);margin-bottom:10px}
+.lists a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-decoration:none;font:400 clamp(23px,2.4vw,30px)/1.2 var(--serif);padding-block:11px}.lists a:hover span{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px}.lists time{font:15px "Schibsted Grotesk",sans-serif;color:var(--soft)}
+</style>
+<h1>Writing</h1><div id="newest"></div>
+<div class="lists"><div><h2>Poetry</h2><div id="poems"></div></div><div><h2>Prose and essays</h2><div id="essays"></div></div></div></section>
+
+<section id="v-photography" hidden>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:32px}.tabs button{font:inherit;background:none;border:0;border-bottom:2px solid transparent;color:var(--soft);padding:0;min-height:44px;cursor:pointer}.tabs button[aria-pressed=true],.tabs button:hover{color:var(--ink);border-color:currentColor}
+.wall{columns:3 300px;column-gap:14px}.wall button{display:block;width:100%;padding:0;border:0;background:none;margin-bottom:14px;cursor:zoom-in;break-inside:avoid}.wall img{display:block;width:100%;height:auto;transition:opacity .25s}.wall:hover button:not(:hover) img{opacity:.75}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0b0b0b;color:#f3f1ee}dialog img{position:absolute;inset:0;margin:auto;max-width:92vw;max-height:80dvh;width:min(92vw,1200px);height:auto;object-fit:contain}
+dialog div{position:absolute;inset:auto 0 0;display:flex;justify-content:center;align-items:center;gap:16px;padding:14px}dialog button{font:inherit;color:inherit;background:none;border:0;min-height:44px;padding-inline:12px;cursor:pointer}
+</style>
+<h1>Photography</h1><div class="tabs" id="tabs"></div><div class="wall" id="wall"></div>
+<dialog id="box" aria-label="Photo viewer"><img id="big" alt=""><div><button id="prev">Previous</button><span id="cap"></span><button id="next">Next</button><button id="shut">Close</button></div></dialog></section>
+
+<section id="v-illustration" hidden>
+<style>
+.loops{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.loops figure{margin:0;grid-column:span 2;background:#fff;display:grid;place-items:center;aspect-ratio:1}.loops figure:first-child{grid-column:span 6;aspect-ratio:21/10}.loops svg{width:70%;height:80%}
+@media(max-width:640px){.loops figure{grid-column:span 6}.loops figure:first-child{aspect-ratio:1}}
+.lp *{transform-box:fill-box}.lids{transform-origin:50% 0;animation:slow 5s infinite}@keyframes slow{0%,45%,85%,100%{transform:scaleY(0)}58%,68%{transform:scaleY(1)}}.tail{transform-origin:0 100%;animation:sw 2.6s ease-in-out infinite alternate}.stem{transform-origin:50% 100%;animation:sw 3s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+.ball{transform-origin:50% 100%;animation:bn .9s cubic-bezier(.3,0,.7,1) infinite alternate}@keyframes bn{from{transform:scale(1.25,.72)}25%{transform:scale(.95,1.06)}to{transform:translateY(-78px)}}.moon{animation:mn 7s ease-in-out infinite alternate}@keyframes mn{from{transform:translateX(-12px)}to{transform:translateX(118px)}}
+.loops video,.loops img{width:100%;height:100%;object-fit:contain;display:block}.loops figure{overflow:hidden}.loops figure:first-child:has(video,img){aspect-ratio:16/9}@media(max-width:640px){.loops figure:first-child:has(video,img){aspect-ratio:1}}
+.note{margin-bottom:24px;max-width:60ch}
+</style>
+<h1>Illustration</h1><p class="note" id="note" hidden>These four loops are stand-ins, holding the space for the real drawings and animations.</p>
+<div class="loops" id="loops"></div></section>
+
+<section id="v-about" hidden><style>.ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px 6vw;align-items:start;padding-top:clamp(28px,5vw,64px)}.ab img{width:100%;display:block}#v-about h1{margin-top:0}.ab a{text-underline-offset:4px}.ab p{font:400 clamp(21px,2vw,26px)/1.45 var(--serif);margin-bottom:1em;max-width:34ch}</style>
+<div class="ab"><img id="abpic" alt=""><div><h1 id="abt"></h1><div id="abx"></div></div></div></section>
+
+<section id="v-piece" hidden><style>
+.piece{max-width:680px;margin:clamp(28px,6vw,88px) auto 0;font:400 clamp(19px,1.5vw,22px)/1.62 var(--serif)}.piece h1{margin-bottom:12px}.piece .when{font:16px "Schibsted Grotesk",sans-serif;color:var(--soft);margin-bottom:44px}
+.piece p{margin-bottom:1.15em}.piece h2,.piece h3{margin:1.6em 0 .5em}.piece img{max-width:100%;height:auto;display:block;margin:1.6em 0}.piece blockquote{margin:1.4em 0;padding-left:1.2em;font-style:italic}.piece a{text-underline-offset:4px;overflow-wrap:anywhere}
+.turn{max-width:680px;margin:72px auto 0;padding-top:20px;border-top:1.5px solid;display:flex;justify-content:space-between;gap:24px;font:400 20px/1.3 var(--serif)}.turn a:last-child{text-align:right;margin-left:auto}
+</style><article class="piece" id="piece"></article><nav class="turn" id="turn" aria-label="More writing"></nav></section>
+</main>
+<footer><span id="tag"></span><a href="#home">Back to the head</a></footer>
+<script>
+/* This page is filled in by tools/build.py from the content folder. Edit content there, not here. */
+const DATA=__DATA__;
+{
+const $=i=>document.getElementById(i),all=(s,r=document)=>[...r.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,touch=matchMedia('(hover:none)').matches;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),D=DATA,photos=D.photos,W=D.writing,poems=W.filter(p=>p.kind==='poetry'),essays=W.filter(p=>p.kind==='essays'),spoken=D.mouth.length?D.mouth:W.slice(0,5).map(p=>p.title),to=p=>p.html?'#'+p.id:esc(p.link),when=p=>new Date(p.date+'T12:00').toLocaleDateString('en',{month:'long',year:'numeric'}),sort=p=>p.kind==='poetry'?'poem':'essay';
+const S='class="ln"';
+const art={cat:`<svg class="lp" viewBox="0 0 320 240" role="img" aria-label="A cat blinking slowly"><path class="ln tail" d="M226 206C284 206 296 160 272 128"/><path ${S} style="fill:#fff" d="M92 214C70 150 84 108 98 96L92 40 130 68C150 62 170 62 190 68L228 40 222 96C236 108 250 150 228 214Z"/><circle cx="132" cy="118" r="17" fill="#ffd84d"/><circle cx="188" cy="118" r="17" fill="#ffd84d"/><g fill="#171717"><circle cx="132" cy="118" r="8"/><circle cx="188" cy="118" r="8"/></g><circle ${S} cx="132" cy="118" r="17"/><circle ${S} cx="188" cy="118" r="17"/><g class="lids" fill="#fff"><path ${S} style="fill:#fff" d="M112 98H152V122Q132 142 112 122ZM168 98H208V122Q188 142 168 122Z"/></g><path ${S} d="M153 146H167L160 153ZM160 153C158 166 146 166 142 160M160 153C162 166 174 166 178 160"/></svg>`,
+ball:`<svg class="lp" viewBox="0 0 200 200" role="img" aria-label="A bouncing blob"><path ${S} d="M40 182H160"/><g class="ball"><circle ${S} style="fill:#7fb2ff" cx="100" cy="140" r="40"/><circle cx="87" cy="134" r="5"/><circle cx="113" cy="134" r="5"/></g></svg>`,
+plant:`<svg class="lp" viewBox="0 0 200 200" role="img" aria-label="A swaying plant"><g class="stem"><path ${S} d="M100 140V50"/><path ${S} style="fill:#8fce9b" d="M100 112C60 112 54 84 52 72 80 72 98 86 100 112ZM100 90C140 90 146 60 148 48 120 50 102 64 100 90Z"/><circle ${S} style="fill:#ffd84d" cx="100" cy="42" r="15"/></g><path ${S} style="fill:#e294b7" d="M66 138H134L124 188H76Z"/></svg>`,
+moon:`<svg class="lp" viewBox="0 0 200 200" role="img" aria-label="A waxing moon"><defs><clipPath id="mc"><circle cx="100" cy="100" r="62"/></clipPath></defs><circle cx="100" cy="100" r="62" fill="#ffd84d"/><g clip-path="url(#mc)"><circle class="moon" cx="100" cy="100" r="64"/></g><circle ${S} cx="100" cy="100" r="62"/></svg>`};
+const film=a=>a.video?`<video src="${a.video}" poster="${a.image}" muted loop playsinline preload="metadata" ${calm?'controls':''} aria-label="${esc(a.title)}"></video>`:`<img src="${a.image}" alt="${esc(a.title)}" loading="lazy">`;
+if(D.art.length)$('loops').innerHTML=D.art.map(a=>`<figure>${film(a)}</figure>`).join('');else{$('note').hidden=false;$('loops').innerHTML=Object.keys(art).map(k=>`<figure data-loop="${k}"></figure>`).join('')}
+const row=p=>`<a href="${to(p)}"><span>${esc(p.title)}</span><time>${p.date.slice(0,4)}</time></a>`;
+$('poems').innerHTML=poems.map(row).join('');$('essays').innerHTML=essays.map(row).join('');
+const top=W[0],pic=photos[0];
+if(top){$('newest').innerHTML=`<a class="latest" href="${to(top)}">${esc(top.title)}<small>Newest ${sort(top)}, ${when(top)}</small></a>`}
+$('trio').innerHTML=(pic?`<a href="#photography"><span class="pic"><img src="${pic.small}" alt="${esc(pic.alt)}"></span>${esc(pic.series)}, photographs</a>`:'')+(top?`<a href="${to(top)}"><span class="pic poem">${esc(top.title)}</span>Newest ${sort(top)}</a>`:'')+`<a href="#illustration"><span class="pic draw" ${D.art.length?'':'data-loop="cat"'}>${D.art.length?`<img src="${D.art[0].image}" alt="${esc(D.art[0].title)}">`:''}</span>Loops and drawings</a>`;
+all('[data-loop]').forEach(e=>e.innerHTML=art[e.dataset.loop]);
+$('tag').textContent=D.tagline;$('abt').textContent=D.about.title;$('abx').innerHTML=D.about.html;
+const face=photos.find(p=>p.series==='City'&&p.w>p.h)||pic;if(face){$('abpic').src=face.large;$('abpic').alt=face.alt}else $('abpic').remove();
+if(!calm){const see=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()));all('video').forEach(v=>see.observe(v))}
+all('video').forEach(v=>v.addEventListener('click',()=>{if(!v.controls){v.controls=true;v.muted=false}}));
+
+/* pages */
+const views=['home','writing','photography','illustration','about','piece'];
+function read(i){const p=W[i],same=W.filter(x=>x.kind===p.kind&&x.html),k=same.indexOf(p),a=same[k-1],b=same[k+1];$('piece').className='piece '+p.kind;$('piece').innerHTML=`<h1>${esc(p.title)}</h1><div class="when">${when(p)}</div>${p.html}`;$('turn').innerHTML=(a?`<a href="#${a.id}">Newer: ${esc(a.title)}</a>`:'')+(b?`<a href="#${b.id}">Older: ${esc(b.title)}</a>`:'')}
+const name=document.title;
+function show(){const h=location.hash.slice(1),i=W.findIndex(p=>p.id===h&&p.html),v=i>=0?'piece':views.includes(h)?h:'home';if(i>=0)read(i);document.title=i>=0?`${W[i].title}, ${name}`:name;document.body.dataset.v=v;views.forEach(x=>$('v-'+x).hidden=x!==v);all('nav a').forEach(a=>a.hash==='#'+(v==='piece'?'writing':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+
+/* photographs */
+const series=['All',...new Set(photos.map(p=>p.series))];let now=photos,at=0;
+function wall(s){now=s==='All'?photos:photos.filter(p=>p.series===s);$('tabs').innerHTML=series.map(x=>`<button aria-pressed="${x===s}">${esc(x)}</button>`).join('');$('wall').innerHTML=now.map((p,i)=>`<button data-i="${i}"><img src="${p.small}" width="${p.w}" height="${p.h}" loading="lazy" alt="${esc(p.alt)}"></button>`).join('')}
+function open(i){at=(i+now.length)%now.length;$('big').src=now[at].large;$('big').alt=now[at].alt;$('cap').textContent=`${at+1} of ${now.length}`;if(!$('box').open)$('box').showModal()}
+wall('All');$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)wall(b.textContent)};$('wall').onclick=e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i)};
+$('prev').onclick=()=>open(at-1);$('next').onclick=()=>open(at+1);$('shut').onclick=()=>$('box').close();$('box').onkeydown=e=>{if(e.key==='ArrowLeft')open(at-1);if(e.key==='ArrowRight')open(at+1)};
+
+if(D.brain.moving)$('inside').innerHTML=`<image href="${calm?D.brain.still:D.brain.moving}" x="520" y="455" width="1034" height="502" preserveAspectRatio="xMidYMid slice"/>`;
+
+/* the head */
+const light_=photos.filter(p=>p.light>70),glances=light_.length>5?light_:photos; // very dark photos make the eyes look shut
+const head=$('head'),hints={eyes:'Photography',mouth:'Writing',brain:'Illustration and animation'},part=p=>head.querySelector(`a[data-part=${p}]`),pics=all('image.photo',head),wrap=head.querySelector('.lidwrap');let n=0,flip=0;
+const swap=()=>{glances.length&&pics.forEach((m,i)=>m.setAttribute('href',glances[(n+i*5)%glances.length].small));n++};swap();
+const blink=flash=>{wrap.classList.add('shut');setTimeout(()=>{swap();if(flash)wrap.classList.toggle('pics');wrap.classList.remove('shut')},130)};
+const pop=()=>{part('brain').classList.add('pop');setTimeout(()=>part('brain').classList.remove('pop'),1700)};
+function light(p,on){part(p).classList.toggle('on',on);$('hint').textContent=on?hints[p]:'Try the eyes, the mouth or the brain';if(p==='eyes'){clearInterval(flip);wrap.classList.toggle('pics',on);if(on)flip=setInterval(blink,1200)}}
+all('[data-part]').forEach(a=>{const p=a.dataset.part;if(!touch){a.addEventListener('pointerenter',()=>light(p,true));a.addEventListener('pointerleave',()=>light(p,false))}a.addEventListener('focus',()=>light(p,true));a.addEventListener('blur',()=>light(p,false))});
+part('brain').addEventListener('click',e=>{if(calm)return;e.preventDefault();light('brain',true);setTimeout(()=>{light('brain',false);location.hash='illustration'},touch?750:380)});
+if(!calm)setTimeout(pop,700);
+if(touch&&!calm){setInterval(()=>blink(true),2400);setInterval(pop,7000)}else if(!calm)setInterval(()=>{if(!part('eyes').classList.contains('on'))blink()},4300);
+addEventListener('pointermove',e=>{all('.iris',head).forEach(g=>{const r=g.closest('.eye').getBoundingClientRect(),x=e.clientX-r.x-r.width/2,y=e.clientY-r.y-r.height/2,d=Math.hypot(x,y)||1,k=Math.min(1,d/200);g.setAttribute('transform',`translate(${x/d*34*k} ${y/d*10*k})`)})});
+/* the lips part, and words travel along a curve that starts between them */
+const say=$('say'),line=say.parentNode,L=$('breath').getTotalLength(),clear=470;let w=0,t0=performance.now()+500,len=0;
+function lips(m){const y=56*m,k=1-.13*m;$('lipt').setAttribute('transform',`translate(0 ${-9*m})`);$('lipb').setAttribute('transform',`translate(${983*(1-k)} ${y}) scale(${k} 1)`);$('gap').setAttribute('visibility',m>.03?'visible':'hidden');$('gap').setAttribute('d',`M872 ${1560-6*m}L1094 ${1553-6*m}L${983+103*k} ${1556+y}Q983 ${1572+y} ${983-103*k} ${1562+y}Z`)}
+function next(){say.textContent=spoken[w%spoken.length]||'';line.style.fontSize='';len=say.getComputedTextLength();const room=L-clear-20;if(len>room){line.style.fontSize=Math.max(62,124*room/len)+'px';len=say.getComputedTextLength()}}
+next();document.fonts&&document.fonts.ready.then(()=>{const now=w;next();w=now});
+if(calm){lips(.6);say.setAttribute('startOffset',Math.min(L,len+clear))}
+else requestAnimationFrame(function tick(t){const s=Math.max(0,(t-t0)/1000),end=len+clear,out=Math.max(2.6,end/480),hold=out+2.8,talking=s>0&&s<out*.62;
+if(s>hold+.9){w++;next();t0=t+250}
+const k=Math.min(1,s/out);say.setAttribute('startOffset',(1-(1-k)**2)*end);line.style.opacity=s<=0?0:s>hold?Math.max(0,1-(s-hold)/.6):1;
+const target=talking?.72+.28*Math.sin(s*11):part('mouth').classList.contains('on')?.5:0;tick.m=(tick.m||0)+(target-(tick.m||0))*.22;lips(tick.m);requestAnimationFrame(tick)});
+}
+</script></body></html>

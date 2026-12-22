@@ -1,0 +1,6 @@
+markdown==3.11
+pillow
+pillow-heif
+pyyaml
+markdownify
+beautifulsoup4

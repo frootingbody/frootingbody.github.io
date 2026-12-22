@@ -1,0 +1,1 @@
+Drawings and animations go in this folder.
